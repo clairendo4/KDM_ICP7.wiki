@@ -203,7 +203,7 @@ FullName
 
 ***
 
-**b.Report the predicates(Object Properties**
+**b.Report the predicates(Object Properties)**
 
 ***
 
@@ -215,7 +215,7 @@ hasGender
 
 ***
 
-**c. Report the triplet**
+**c. Report the triplets**
 Daughter -> hasParent -> some Person
 Mary hasGender Female
 Mary has FullName Mary Jost
@@ -225,6 +225,9 @@ Mary has FullName Mary Jost
 
 
 **WHAT I LEARNED IN THIS ICP**
+
+***
+
 i learned the concept behind ontology and how it deals with subject,object and predicate and i was able to create a triplet. I also learned how to use the protege tool and the meanings of some key tabs like entities, classes, functionality, symmetric, irreflexive and so on. Last but not the least , i learned how to visualize my ontology using webVOWL which was pretty interesting
 
 ***

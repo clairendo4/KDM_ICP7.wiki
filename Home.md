@@ -138,6 +138,7 @@ hasSibling
 hasGender
 ![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/report%20predicatess.png)
 c.Report the triplets
+Daughter -> hasParent -> some Person
 Mary hasGender Female
 Mary has FullName Mary Jost
 ![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/reporting%20triplets.png)

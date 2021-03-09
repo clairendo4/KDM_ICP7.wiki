@@ -53,3 +53,48 @@ Link: http://vowl.visualdataweb.org/webvowl.html
 ![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/webvowl.png)
 Ontology View
 ![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/ontolgy%20diagram.png)
+**RELATING THE CLASSES**
+**CREATING AN OBJECT PROPERTY**
+Object properties link one entity to another entity.
+Creating a new OWLobjectproperty “hasGender” and adding person and gender as domain and range from description
+![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/person%20as%20domain%20from%20description.png)
+![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/gender%20as%20range%20from%20description.png)
+
+**Property Domains and Ranges**
+Properties link  individuals from the domain to individuals from the range
+**CREATING INVERSE PROPERTIES**
+Let’s make hasChild and hasParent properties inverse to each other. 
+First we create hasChild and hasParent by clicking on the add sub property tab for owl topObjectProperty.
+**CREATING HASCHILD**
+![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/haschild%20property.png)
+**CREATING HASPARENT**
+![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/hasParent%20property.png)
+**MAKING hasChild inverse of hasParent**
+Now we will make hasChild and hasParent properties inverse to each other by selecting hasChild and the select the add button next to inverse of, then select hasParent property from the hierarchy of object properties
+![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/making%20hasChild%20inverse%20of%20HasParent.png)
+**CREATING DATA PROPERTY**
+Datatype properties link entitly to XML schema datatype or rdf:literal
+By using the Add Sub Property tab , we will create a new object property from the empty Data property tree. We will create new sub property “FullName” and later specify the domain and range of fullname property
+**Creating sub property FullName**
+**Specifying the Domain as Person**
+![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/Domain%20Fullname%20as%20Person.png)
+**Specifying the Range as xsd:string**
+![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/Fullname%20Ranges.png)
+displaying both
+![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/Fullname%20Domain%20and%20range%20display.png)
+**hasGender as Functional property**
+Functional property can have only one member in the range for any member of the domain and an inverse functional is the opposite as in each member of the domain can correspond only to member of the range
+We will set hasGender property as a functional property so that each person can have only one gender in this case
+![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/hasGender%20Functional.png)
+**CREATING OBJECT PROPERTY HASSIBLING**
+We learned some characteristics some characteristics of object properties and for our sub property hasSibling, we will apply the symmetric and irreflexive properties
+Symmetric here means that if x is a property of y then y is a property of x , in this case for example if john is a sibling of sean then sean is also a sibling of John
+Irreflexive here means that x aproperty x cannot be true because john cannot be a sibling of himself
+![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/making%20hasSibling%20irreflexive%20and%20symmetric.png)
+**ADD A RESTRICTION TO PERSON**
+We are adding a restriction to subclass of person that specifies that it must have exactly one gender 
+![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/adding%20restriction%20to%20person.png)
+![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/adding%20restriction%20to%20person%20visualization.png)
+**VISUALIZATION OF ONTOLOGY 2**
+Now let us view our ontology after adding the above properties
+![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/ontology%20diagram2.png)

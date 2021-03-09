@@ -177,7 +177,13 @@ Adding Individual Mary under Person
 Add Namespace i.e my ontology URL and query the list of all entities that hasGender Female
 ![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/entity%20Mary%20viewed%20in%20SPARQL.png)
 From the above screenshot, we see our individual Mary listed as the entity that hasGender Female
+
+***
+
 **a.Report the entities**
+
+***
+
 The entities include classes, data property, individuals and object properties;
 Owl:Thing with subclasses
 * Ethnicity
@@ -188,16 +194,28 @@ Owl:Thing with subclasses
 * Male 
 * Female
 * Mary
+
+***
+
 **Data Properties**
 FullName
 ![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/reporting%20entities.png)
+
+***
+
 **b.Report the predicates(Object Properties**
+
+***
+
 hasParent
 hasChild
 hasSibling
 hasGender
 ![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/report%20predicatess.png)
-c.Report the triplets
+
+***
+
+**c. Report the triplet**
 Daughter -> hasParent -> some Person
 Mary hasGender Female
 Mary has FullName Mary Jost

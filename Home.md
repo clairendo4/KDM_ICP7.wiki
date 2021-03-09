@@ -18,8 +18,8 @@ Defined schematically by;
 Protégé: it is a free open source ontology editor and framework for building intelligent systems
 **DESIGN AND IMPLEMENTATION**
 A- Follow the tutorial provided in the presentation. Create your own ontology using Protégé tool and add all the relations provided in the lab lecture and:
-1.	a.Report the entitiesb.
-2.	Report the predicatesc.
+1.	a.Report the entities
+2.	Report the predicates
 3.	Report the triplets
 First step is to create a new ontology by selecting file-New or ctrl+N from the keyboard
 **NAMING THE ONTOLOGY**
@@ -51,6 +51,8 @@ By going to individuals by class tab then selecting Gender in Class Hierarchy, I
 Let us visualize our ontology by clicking on the link below and importing the owl file created 
 Link: http://vowl.visualdataweb.org/webvowl.html
 ![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/webvowl.png)
+Uploading JSON file to webvowl
+![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/uploading%20file%20on%20webvowl.png)
 Ontology View
 ![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/ontolgy%20diagram.png)
 **RELATING THE CLASSES**
@@ -86,7 +88,7 @@ displaying both
 Functional property can have only one member in the range for any member of the domain and an inverse functional is the opposite as in each member of the domain can correspond only to member of the range
 We will set hasGender property as a functional property so that each person can have only one gender in this case
 ![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/hasGender%20Functional.png)
-**CREATING OBJECT PROPERTY HASSIBLING**
+**CREATING OBJECT PROPERTY hasSibiling**
 We learned some characteristics some characteristics of object properties and for our sub property hasSibling, we will apply the symmetric and irreflexive properties
 Symmetric here means that if x is a property of y then y is a property of x , in this case for example if john is a sibling of sean then sean is also a sibling of John
 Irreflexive here means that x aproperty x cannot be true because john cannot be a sibling of himself
@@ -110,7 +112,7 @@ Another way we can make our ontology complex was to use daughter as equivalent c
 To tie together a set of component ontologies as part of a third it is frequently useful to be able to indicate that a particular class or property in one ontology is equivalent to a class or property in a second ontology.
 ![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/equivalent%20class%20with%20daughter.png)
 **ONTOLOGY VISUALIZATION 3**
-We can now see how the disjoingwith constructor was applied on our ontology
+We can now see how the disjointwith constructor was applied on our ontology
 ![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/ontology%20diagram3.png)
 **SPARQL Query**
 This Queries our ontology and lists all the subclasses present in it

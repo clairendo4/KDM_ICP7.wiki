@@ -18,7 +18,7 @@ Defined schematically by;
 Protégé: it is a free open source ontology editor and framework for building intelligent systems
 **DESIGN AND IMPLEMENTATION**
 A- Follow the tutorial provided in the presentation. Create your own ontology using Protégé tool and add all the relations provided in the lab lecture and:
-1.	a.Report the entities
+1.	Report the entities
 2.	Report the predicates
 3.	Report the triplets
 First step is to create a new ontology by selecting file-New or ctrl+N from the keyboard

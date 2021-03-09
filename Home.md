@@ -149,3 +149,5 @@ i learned the concept behind ontology and how it deals with subject,object and p
 At some point in creating my ontology i coulding see the empty class owl:thing which appears by default but i resolved this after few minutes of troubleshooting. other than that , i did not face any other challenges
 **VIDEO LINK**
 https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=11948b77-f41e-4bc1-85d7-ace60041290d
+**SCREENSHOT OF GITHUB REPOSITORY**
+![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/screenshot%20of%20github%20repo.png)

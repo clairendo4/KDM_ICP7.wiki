@@ -1,9 +1,9 @@
 
 **Welcome to my report on ICP7 where we will be focusing on the following topics**
-1.Understanding Semantic Web 
-2.Installing Protégé IDE and building an OWL ontology
-3.Understanding creating and relating subclasses, NamedIndividuals, object properties, data properties, restrictions as well as executing SPARQL query
-4.Accessing WebVOWL to visualize the ontology created.
+* Understanding Semantic Web 
+* Installing Protégé IDE and building an OWL ontology
+* Understanding creating and relating subclasses, NamedIndividuals, object properties, data properties, restrictions as well as executing SPARQL query
+* Accessing WebVOWL to visualize the ontology created.
 
 **INTRODUCTION**
 First we will define some key terms that will be used in this ICP

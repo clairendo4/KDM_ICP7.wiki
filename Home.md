@@ -28,11 +28,28 @@ I created my ontology and named it as family_ClaireNdofor.owl by going to file-s
 ![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/naming%20ontology2.png)
 https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/naming%20ontology3.png
 **CREATING SUBCLASSES FOR EMPTY CLASS OWLTHING**
+**Creating subclasses Person, Gender and Ethnicity; They will be subclasses for owl:Thing**
 I performed this by going to Entities tab then to Classes tab; The empty class tree contains one class called owl:thing , so we will create subclasses for owl:thing
-Creating subclasses Person, Gender and Ethnicity; They will be subclasses for owl:Thing
 Subclass for owl:Thing called Person created as seen below
 ![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/subclass%20person.png)
 Subclass for owl:Thing called Gender created as seen below
 ![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/subclass%20gender.png)
 Subclass for owl:Thing called Ethnicity created as seen below
 ![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/subclass%20Ethnicity.png)
+**Subclasses for Person**
+We will be creating the following subclasses for Person;
+Daughter, Father,Son,Mother,Offspring,Parent
+![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/person%20subclasses.png)
+**Subclasses for Gender**
+Creating NamedIndividual For Gender 
+By going to individuals by class tab then selecting Gender in Class Hierarchy, I click AddIndividuals Icon in instances and lastly type the name on the popup window. I will do this for Male and Female.
+![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/adding%20male%20and%20female%20to%20gender.png)
+![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/adding%20female%20individual.png)
+![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/adding%20male%20individual.png)
+
+**VISUALIZATION OF ONTOLOGY**
+Let us visualize our ontology by clicking on the link below and importing the owl file created 
+Link: http://vowl.visualdataweb.org/webvowl.html
+![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/webvowl.png)
+Ontology View
+![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/ontolgy%20diagram.png)

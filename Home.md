@@ -142,3 +142,10 @@ Daughter -> hasParent -> some Person
 Mary hasGender Female
 Mary has FullName Mary Jost
 ![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/reporting%20triplets.png)
+
+**WHAT I LEARNED IN THIS ICP**
+i learned the concept behind ontology and how it deals with subject,object and predicate and i was able to create a triplet. I also learned how to use the protege tool and the meanings of some key tabs like entities, classes, functionality, symmetric, irreflexive and so on. Last but not the least , i learned how to visualize my ontology using webVOWL which was pretty interesting
+**CHALLENGES FACED**
+At some point in creating my ontology i coulding see the empty class owl:thing which appears by default but i resolved this after few minutes of troubleshooting. other than that , i did not face any other challenges
+**VIDEO LINK**
+https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=11948b77-f41e-4bc1-85d7-ace60041290d

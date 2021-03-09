@@ -130,11 +130,14 @@ Ethnicity
 Gender (Male and Female)
 Person (Daughter,Father,Mother,Offspring,Parent,Son)
 FullName
+![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/reporting%20entities.png)
 **b.Report the predicates**
 hasParent
 hasChild
 hasSibling
 hasGender
+![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/report%20predicatess.png)
 c.Report the triplets
 Mary hasGender Female
 Mary has FullName Mary Jost
+![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/reporting%20triplets.png)

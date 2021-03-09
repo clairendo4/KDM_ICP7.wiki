@@ -124,14 +124,20 @@ Add Namespace i.e my ontology URL and query the list of all entities that hasGen
 ![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/entity%20Mary%20viewed%20in%20SPARQL.png)
 From the above screenshot, we see our individual Mary listed as the entity that hasGender Female
 **a.Report the entities**
-The entities are;
+The entities include classes, data property, individuals and object properties;
 Owl:Thing with subclasses
 Ethnicity
-Gender (Male and Female)
+Gender
 Person (Daughter,Father,Mother,Offspring,Parent,Son)
+
+**Individuals**
+Male 
+Female
+Mary
+**Data Properties**
 FullName
 ![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/reporting%20entities.png)
-**b.Report the predicates**
+**b.Report the predicates(Object Properties**
 hasParent
 hasChild
 hasSibling

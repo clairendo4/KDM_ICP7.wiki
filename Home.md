@@ -95,6 +95,29 @@ Irreflexive here means that x aproperty x cannot be true because john cannot be 
 We are adding a restriction to subclass of person that specifies that it must have exactly one gender 
 ![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/adding%20restriction%20to%20person.png)
 ![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/adding%20restriction%20to%20person%20visualization.png)
+**2.Display your ontology using VOWL**
 **VISUALIZATION OF ONTOLOGY 2**
 Now let us view our ontology after adding the above properties
 ![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/ontology%20diagram2.png)
+**MAKING FAMILY ONTOLOGY COMPLEX**
+For making our ontology complex, we focus on disjointwith constructor which is a property that allows us to disjoint classes
+disjointWithconstructor guarantees that an individual that is a member of one class cannot simultaneously be an instance of a specified other class
+**Disjoint Classes Ethnicity and person using Class Hierarchy**
+![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/disjoint%20class%20Ethnicity.png)
+![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/disjoint%20class%20Person.png)
+**Equivalent Class using Class Expression Editor**
+Another way we can make our ontology complex was to use daughter as equivalent class 
+To tie together a set of component ontologies as part of a third it is frequently useful to be able to indicate that a particular class or property in one ontology is equivalent to a class or property in a second ontology.
+![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/equivalent%20class%20with%20daughter.png)
+**ONTOLOGY VISUALIZATION 3**
+We can now see how the disjoingwith constructor was applied on our ontology
+![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/ontology%20diagram3.png)
+**SPARQL Query**
+This Queries our ontology and lists all the subclasses present in it
+Screenshot
+![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/SPARQL.png)
+Adding Individual Mary under Person
+![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/Add%20individual%20Mary(Data%20and%20Object).png)
+Add Namespace i.e my ontology URL and query the list of all entities that hasGender Female
+![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/entity%20Mary%20viewed%20in%20SPARQL.png)
+From the above screenshot, we see our individual Mary listed as the entity that hasGender Female

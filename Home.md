@@ -7,26 +7,49 @@
 
 **INTRODUCTION**
 First we will define some key terms that will be used in this ICP
-**Semantic Web:** The Semantic Web is a vision about an extension of the existing World Wide Web, which provides software programs with machine-interpretable metadata of the published information and data. In other words, we add further data descriptors to otherwise existing content and data on the Web. 
+
+***
+
+**Semantic Web:** The Semantic Web is a vision about an extension of the existing World Wide Web, which provides software programs with machine-
+
+interpretable metadata of the published information and data. In other words, we add further data descriptors to otherwise existing content and data on the Web. 
 Reference: https://www.ontotext.com/knowledgehub/fundamentals/what-is-the-semantic-web/
+
+***
+
 **Ontology:** It can be defined as study of of concepts such as existence, being, becoming and reality and all nature that exists and the different entities and categories between them
 Defined schematically by;
 * Classes
 * Relationship types
 * Attributes
-**WebVOWL:** it is a web application used for the interactive visualization of ontologies which are automatically generated from JSON  files into which the ontologies need to be converted
+
+***
+**WebVOWL:**
+ it is a web application used for the interactive visualization of ontologies which are automatically generated from JSON  files into which the ontologies need to be converted
 Protégé: it is a free open source ontology editor and framework for building intelligent systems
+
+***
+
 **DESIGN AND IMPLEMENTATION**
+
+***
+
 A- Follow the tutorial provided in the presentation. Create your own ontology using Protégé tool and add all the relations provided in the lab lecture and:
 1.	Report the entities
 2.	Report the predicates
 3.	Report the triplets
 First step is to create a new ontology by selecting file-New or ctrl+N from the keyboard
+
+***
+
 **NAMING THE ONTOLOGY**
 I created my ontology and named it as family_ClaireNdofor.owl by going to file-save as and selecting owlsyntax for my file type, see steps below
 ![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/naming%20ontology1.png)
 ![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/naming%20ontology2.png)
 https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/naming%20ontology3.png
+
+***
+
 **CREATING SUBCLASSES FOR EMPTY CLASS OWLTHING**
 **Creating subclasses Person, Gender and Ethnicity; They will be subclasses for owl:Thing**
 I performed this by going to Entities tab then to Classes tab; The empty class tree contains one class called owl:thing , so we will create subclasses for owl:thing
@@ -64,12 +87,19 @@ Creating a new OWLobjectproperty “hasGender” and adding person and gender as
 
 **Property Domains and Ranges**
 Properties link  individuals from the domain to individuals from the range
+
+***
+
+
 **CREATING INVERSE PROPERTIES**
+
+***
+
 Let’s make hasChild and hasParent properties inverse to each other. 
 First we create hasChild and hasParent by clicking on the add sub property tab for owl topObjectProperty.
-**CREATING HASCHILD**
+**CREATING hasChild**
 ![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/haschild%20property.png)
-**CREATING HASPARENT**
+**CREATING hasParent**
 ![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/hasParent%20property.png)
 **MAKING hasChild inverse of hasParent**
 Now we will make hasChild and hasParent properties inverse to each other by selecting hasChild and the select the add button next to inverse of, then select hasParent property from the hierarchy of object properties
@@ -126,14 +156,14 @@ From the above screenshot, we see our individual Mary listed as the entity that 
 **a.Report the entities**
 The entities include classes, data property, individuals and object properties;
 Owl:Thing with subclasses
-Ethnicity
-Gender
-Person (Daughter,Father,Mother,Offspring,Parent,Son)
+* Ethnicity
+* Gender
+* Person (Daughter,Father,Mother,Offspring,Parent,Son)
 
 **Individuals**
-Male 
-Female
-Mary
+* Male 
+* Female
+* Mary
 **Data Properties**
 FullName
 ![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/reporting%20entities.png)
@@ -149,10 +179,19 @@ Mary hasGender Female
 Mary has FullName Mary Jost
 ![](https://github.com/clairendo4/KDM_ICP7/blob/main/screenshots/reporting%20triplets.png)
 
+***
+
+
 **WHAT I LEARNED IN THIS ICP**
 i learned the concept behind ontology and how it deals with subject,object and predicate and i was able to create a triplet. I also learned how to use the protege tool and the meanings of some key tabs like entities, classes, functionality, symmetric, irreflexive and so on. Last but not the least , i learned how to visualize my ontology using webVOWL which was pretty interesting
+
+***
+
 **CHALLENGES FACED**
 At some point in creating my ontology i coulding see the empty class owl:thing which appears by default but i resolved this after few minutes of troubleshooting. other than that , i did not face any other challenges
+
+***
+
 **VIDEO LINK**
 https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=11948b77-f41e-4bc1-85d7-ace60041290d
 **SCREENSHOT OF GITHUB REPOSITORY**
